@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LABOS // College Lab Kernel</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="boot-overlay" id="bootOverlay">
+    <div class="boot-mark">LAB<span>OS</span></div>
+    <div class="boot-lines" id="bootLines"></div>
+  </div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-block">
+        <div class="brand-icon"><span></span><span></span><span></span><span></span></div>
+        <div>
+          <div class="brand">LAB<span>OS</span></div>
+          <div class="brand-sub">LAB KERNEL / DSA+OS</div>
+        </div>
+      </div>
+
+      <div class="rail-status">
+        <span class="pulse-dot"></span>
+        <div><b>KERNEL LINK</b><small id="railKernel">CONNECTING</small></div>
+        <em id="railTick">T+0000</em>
+      </div>
+
+      <nav id="nav"></nav>
+
+      <div class="sidebar-foot">
+        <div class="tiny-grid"><span>CORE</span><b>C11</b><span>PORT</span><b>8787</b><span>MODE</span><b>HYBRID</b></div>
+        <button class="ghost danger" id="resetDemo">RESET DEMO DATA</button>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div class="crumb">
+          <span class="eyebrow">LABOS / MODULE</span>
+          <h1 id="pageTitle">SYSTEM OVERVIEW</h1>
+        </div>
+        <div class="top-instruments">
+          <div class="instrument"><span>CPU BUS</span><b id="topCpu">0%</b><i><u id="topCpuBar"></u></i></div>
+          <div class="instrument"><span>MEM BUS</span><b id="topRam">0%</b><i><u id="topRamBar"></u></i></div>
+          <div class="system-pill"><span></span><div><small>SYSTEM STATUS</small><b id="systemState">OPERATIONAL</b></div></div>
+        </div>
+      </header>
+      <section id="page" class="page"></section>
+    </main>
+  </div>
+
+  <div class="toast-stack" id="toasts"></div>
+  <div class="modal-backdrop hidden" id="modalBackdrop"><div class="modal" id="modal"></div></div>
+  <script src="/app.js"></script>
+</body>
+</html>
